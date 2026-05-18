@@ -1,0 +1,50 @@
+@model WebApplication6.Models.Employee
+
+
+<div class="container mt-5">
+    
+    <div class="row justify-content-center">
+        
+        <div class="col-md-6">
+            
+            <div class="card shadow p-4">
+                
+                <h2 class="text-center mb-4">Employee Form</h2>
+
+                <form asp-action="Details" asp-controller="Home" method="post">
+
+                    <div class="mb-3">
+                        <label asp-for="FirstName" class="form-label"></label>
+                        <input asp-for="FirstName" class="form-control" placeholder="Enter First Name" />
+                    </div>
+
+                    <div class="mb-3">
+                        <label asp-for="LastName" class="form-label"></label>
+                        <input asp-for="LastName" class="form-control" placeholder="Enter Last Name" />
+                    </div>
+
+                    <div class="mb-3">
+                        <label asp-for="Email" class="form-label"></label>
+                        <input asp-for="Email" class="form-control" placeholder="Enter Email" />
+                    </div>
+
+                    <div class="mb-3">
+                        <label asp-for="Salary" class="form-label"></label>
+                        <input asp-for="Salary" class="form-control" placeholder="Enter Salary" />
+                    </div>
+
+                    <div class="d-grid">
+                        <button type="submit" class="btn btn-primary">
+                            Submit
+                        </button>
+                    </div>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
